@@ -1,0 +1,1775 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz 3 Meses, Minha PINCESINHA 💖</title>
+
+  <!-- Fontes românticas do Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+/* ═══════════════════════════════════════════════════════════
+   SITE 3 MESES DE NAMORO — AMANDA 💖
+   Paleta e fontes ficam aqui no :root.
+   Quer mudar as cores do site inteiro? Edite só estas variáveis.
+   ═══════════════════════════════════════════════════════════ */
+:root {
+  /* ── Paleta romântica (rosa bebê · cereja · lavanda · branco quente · ameixa) ── */
+  --rosa-claro:  #ffe6f1;   /* fundo suave                */
+  --rosa-bebe:   #ffd7e8;   /* rosa bebê delicado         */
+  --rosa:        #ff9ec4;   /* destaques fofos            */
+  --rosa-forte:  #e64d8c;   /* botões e títulos           */
+  --rosa-cereja: #d83a79;   /* acento mais intenso        */
+  --vermelho:    #ff6f92;   /* coração / detalhes         */
+  --coral:       #ff8fa8;   /* brilho quente              */
+  --lilas:       #c3a3f2;   /* gradientes e sombras       */
+  --lilas-claro: #f4ecff;   /* cards lavanda              */
+  --lavanda:     #b58cef;   /* acento lilás profundo      */
+  --branco:      #fffbfd;   /* "papel" da cartinha        */
+  --branco-quente:#fff6fb;  /* branco aquecido            */
+  --texto:       #5a3d51;   /* texto ameixa principal     */
+  --texto-suave: #8a6d80;   /* texto secundário           */
+
+  --fonte-romantica: "Dancing Script", cursive; /* títulos  */
+  --fonte-corpo:     "Quicksand", sans-serif;   /* textos   */
+
+  /* ── Gradientes ── */
+  --grad-botao:  linear-gradient(135deg, #ff7d9e 0%, #e64d8c 55%, #d83a79 100%);
+  --grad-suave:  linear-gradient(135deg, #ff9ec4, #c3a3f2);
+  --grad-card:   linear-gradient(155deg, rgba(255,255,255,.92), rgba(255,242,249,.66));
+  --grad-titulo: linear-gradient(100deg, #e64d8c 0%, #b46ce0 100%);
+  --grad-borda:  linear-gradient(130deg, #ff9ec4, #c3a3f2, #ffc0d6, #b58cef);
+
+  /* ── Sombras rosadas ── */
+  --sombra-sm:  0 4px 14px rgba(230, 77, 140, .12);
+  --sombra:     0 16px 38px rgba(230, 77, 140, .16);
+  --sombra-lg:  0 28px 64px rgba(216, 58, 121, .26);
+  --sombra-glow:0 0 30px rgba(255, 158, 196, .55);
+
+  /* ── Bordas e raios ── */
+  --raio-sm: 16px;
+  --raio:    26px;
+  --raio-lg: 34px;
+  --borda-vidro: 1px solid rgba(255, 255, 255, .65);
+
+  /* ── Blur (glassmorphism) ── */
+  --blur:    14px;
+  --blur-sm: 8px;
+
+  /* ── Espaçamento ── */
+  --esp-1: 8px;
+  --esp-2: 16px;
+  --esp-3: 24px;
+  --esp-4: 40px;
+  --esp-5: 64px;
+}
+
+.emoji,
+.card-icone,
+.card-amor-emoji,
+.card-zoeira-emoji,
+.modal-emoji,
+.coracao-flutuante,
+.brilho {
+  font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  color: initial;
+  background: none;
+  -webkit-text-fill-color: initial;
+}
+
+/* ───────── Reset básico ───────── */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--fonte-corpo);
+  color: var(--texto);
+  background:
+    radial-gradient(1200px 700px at 12% -8%, #fff0f7 0%, rgba(255,240,247,0) 55%),
+    radial-gradient(1000px 620px at 92% 4%, #f2e9ff 0%, rgba(242,233,255,0) 55%),
+    radial-gradient(900px 700px at 50% 108%, #ffe1ee 0%, rgba(255,225,238,0) 60%),
+    linear-gradient(165deg, #ffe9f2 0%, #fff2f8 32%, #f6effc 66%, #ffe6f1 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  overflow-x: hidden;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Manchas suaves de cor ao fundo — profundidade sem atrapalhar cliques/leitura */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: .55;
+}
+body::before {
+  width: 46vw; height: 46vw;
+  top: -12vw; left: -10vw;
+  background: radial-gradient(circle, rgba(255,158,196,.75), rgba(255,158,196,0) 70%);
+  animation: manchaFlutua 16s ease-in-out infinite;
+}
+body::after {
+  width: 42vw; height: 42vw;
+  bottom: -14vw; right: -12vw;
+  background: radial-gradient(circle, rgba(181,140,239,.6), rgba(181,140,239,0) 70%);
+  animation: manchaFlutua 20s ease-in-out infinite reverse;
+}
+
+@keyframes manchaFlutua {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%      { transform: translate(3vw, 4vw) scale(1.12); }
+}
+
+/* ═══════════════════════════════════════════════
+   FUNDO MÁGICO — corações e brilhos flutuantes
+   (os elementos são criados pelo script embutido)
+   ═══════════════════════════════════════════════ */
+#fundo-magico {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+/* Coração que sobe pela tela */
+.coracao-flutuante {
+  position: absolute;
+  bottom: -40px;
+  font-size: 22px;
+  animation: subir linear forwards;
+  opacity: .85;
+  will-change: transform, opacity;
+  filter: drop-shadow(0 3px 6px rgba(230, 77, 140, .25));
+}
+
+@keyframes subir {
+  0%   { transform: translateY(0) rotate(0deg) scale(1); opacity: .9; }
+  100% { transform: translateY(-110vh) rotate(35deg) scale(1.25); opacity: 0; }
+}
+
+/* Brilho/partícula fofa que pisca */
+.brilho {
+  position: absolute;
+  font-size: 14px;
+  animation: piscar 2.6s ease-in-out infinite;
+  opacity: 0;
+}
+
+@keyframes piscar {
+  0%, 100% { opacity: 0; transform: scale(.4) rotate(0deg); }
+  50%      { opacity: .9; transform: scale(1.1) rotate(25deg); }
+}
+
+/* ═══════════════════════════════════════════════
+   HERO — A CARTINHA
+   ═══════════════════════════════════════════════ */
+.hero {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: var(--esp-3);
+}
+
+/* ── Envelope fechado ── */
+.envelope {
+  position: relative;
+  width: min(360px, 86vw);
+  cursor: pointer;
+  transition: transform .35s cubic-bezier(.34, 1.56, .64, 1);
+  animation: flutuar 3.4s ease-in-out infinite;
+}
+
+.envelope::after {
+  /* halo suave por trás do envelope */
+  content: "";
+  position: absolute;
+  inset: -14% -8%;
+  z-index: -1;
+  background: radial-gradient(closest-side, rgba(255,158,196,.5), rgba(255,158,196,0) 75%);
+  filter: blur(10px);
+  opacity: .9;
+}
+
+.envelope:hover, .envelope:focus-visible { transform: scale(1.06) translateY(-4px); outline: none; }
+.envelope:focus-visible .envelope-corpo { box-shadow: 0 0 0 4px var(--rosa), var(--sombra-lg); }
+
+@keyframes flutuar {
+  0%, 100% { translate: 0 0; }
+  50%      { translate: 0 -12px; }
+}
+
+.envelope-corpo {
+  background:
+    linear-gradient(180deg, #fffdfe 0%, #fff2f8 100%);
+  border: 2px solid rgba(255, 158, 196, .7);
+  border-radius: 20px;
+  padding: 78px 26px 40px;
+  box-shadow:
+    var(--sombra-lg),
+    inset 0 1px 0 rgba(255,255,255,.9);
+  position: relative;
+  overflow: hidden;
+}
+
+/* linhas diagonais discretas, textura de papel de carta */
+.envelope-corpo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(255,158,196,.14) 0%, rgba(255,158,196,0) 42%),
+    linear-gradient(-135deg, rgba(181,140,239,.12) 0%, rgba(181,140,239,0) 42%);
+  pointer-events: none;
+}
+
+/* "Aba" triangular do envelope */
+.envelope-aba {
+  position: absolute;
+  top: 0; left: 50%;
+  translate: -50% 0;
+  width: 0; height: 0;
+  border-left: 96px solid transparent;
+  border-right: 96px solid transparent;
+  border-top: 76px solid var(--rosa);
+  z-index: 2;
+  filter: drop-shadow(0 6px 8px rgba(230, 77, 140, .28));
+}
+/* brilho na dobra da aba */
+.envelope-aba::after {
+  content: "";
+  position: absolute;
+  top: -76px; left: -96px;
+  border-left: 96px solid transparent;
+  border-right: 96px solid transparent;
+  border-top: 76px solid rgba(255, 255, 255, .18);
+}
+
+.selo {
+  position: absolute;
+  top: 48px; left: 50%;
+  translate: -50% 0;
+  font-size: 36px;
+  z-index: 3;
+  animation: pulsar 1.4s ease-in-out infinite;
+  filter: drop-shadow(0 4px 8px rgba(216, 58, 121, .35));
+}
+
+@keyframes pulsar {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.18); }
+}
+
+.envelope-texto {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--rosa-forte);
+  letter-spacing: .01em;
+  position: relative;
+}
+
+.envelope-texto span {
+  display: block;
+  font-size: .82rem;
+  font-weight: 600;
+  color: var(--texto-suave);
+  text-transform: uppercase;
+  letter-spacing: .22em;
+  margin-top: 10px;
+}
+
+/* ── Carta aberta (mensagem principal) ── */
+.carta-aberta {
+  position: relative;
+  max-width: 780px;
+  background: var(--grad-card);
+  backdrop-filter: blur(var(--blur));
+  -webkit-backdrop-filter: blur(var(--blur));
+  border-radius: var(--raio-lg);
+  border: var(--borda-vidro);
+  padding: clamp(34px, 6vw, 68px);
+  box-shadow: var(--sombra-lg), inset 0 1px 0 rgba(255,255,255,.8);
+  animation: aparecer 1s cubic-bezier(.22, 1, .36, 1) both;
+  overflow: hidden;
+}
+
+/* moldura de gradiente sutil ao redor da carta */
+.carta-aberta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1.5px;
+  border-radius: inherit;
+  background: var(--grad-borda);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  opacity: .8;
+  pointer-events: none;
+}
+
+/* brilho decorativo no canto */
+.carta-aberta::after {
+  content: "✦";
+  position: absolute;
+  top: 18px; right: 26px;
+  font-size: 1.1rem;
+  color: rgba(230, 77, 140, .35);
+  animation: piscar 3s ease-in-out infinite;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(34px) scale(.95); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.eyebrow {
+  font-size: .82rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--rosa-forte);
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.titulo-principal {
+  font-family: var(--fonte-romantica);
+  font-size: clamp(2.6rem, 7.4vw, 4.6rem);
+  line-height: 1.1;
+  color: var(--texto);
+  letter-spacing: .01em;
+}
+
+.titulo-principal .destaque {
+  background: var(--grad-titulo);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 3px 14px rgba(230, 77, 140, .28));
+}
+
+.frase-digitada {
+  margin: 24px 0 32px;
+  font-size: clamp(1.05rem, 3vw, 1.32rem);
+  font-weight: 600;
+  min-height: 2.2em; /* evita o layout "pular" enquanto digita */
+  color: var(--texto);
+}
+
+.cursor {
+  color: var(--rosa-forte);
+  font-weight: 700;
+  animation: cursor-piscar .8s steps(1) infinite;
+}
+
+@keyframes cursor-piscar { 50% { opacity: 0; } }
+
+/* ═══════════════════════════════════════════════
+   BOTÕES FOFOS
+   ═══════════════════════════════════════════════ */
+.botao {
+  display: inline-block;
+  position: relative;
+  font-family: var(--fonte-corpo);
+  font-weight: 700;
+  font-size: 1rem;
+  color: #fff;
+  background: var(--grad-botao);
+  border: none;
+  border-radius: 999px;            /* bem arredondado */
+  padding: 15px 32px;
+  cursor: pointer;
+  text-decoration: none;
+  letter-spacing: .01em;
+  box-shadow: 0 10px 26px rgba(230, 77, 140, .42), inset 0 1px 0 rgba(255,255,255,.4);
+  transition: transform .3s cubic-bezier(.34,1.56,.64,1), box-shadow .3s ease, filter .3s ease;
+  overflow: hidden;
+}
+
+/* brilho que desliza no hover */
+.botao::after {
+  content: "";
+  position: absolute;
+  top: 0; left: -120%;
+  width: 60%; height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,.5), transparent);
+  transform: skewX(-18deg);
+  transition: left .55s ease;
+}
+
+.botao:hover, .botao:focus-visible {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 18px 38px rgba(230, 77, 140, .52), inset 0 1px 0 rgba(255,255,255,.4);
+  filter: saturate(1.08);
+  outline: none;
+}
+
+.botao:hover::after, .botao:focus-visible::after { left: 140%; }
+
+.botao:active { transform: translateY(-1px) scale(.98); }
+
+.botao-suave {
+  background: var(--grad-suave);
+  box-shadow: 0 10px 26px rgba(181, 140, 239, .4), inset 0 1px 0 rgba(255,255,255,.4);
+}
+.botao-suave:hover, .botao-suave:focus-visible {
+  box-shadow: 0 18px 38px rgba(181, 140, 239, .5), inset 0 1px 0 rgba(255,255,255,.4);
+}
+
+.botao-grande {
+  font-size: 1.15rem;
+  padding: 19px 42px;
+  margin-top: 36px;
+  animation: none;
+}
+
+/* ═══════════════════════════════════════════════
+   SEÇÕES GERAIS
+   ═══════════════════════════════════════════════ */
+.secao {
+  position: relative;
+  z-index: 1;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: clamp(64px, 9vw, 104px) 22px;
+  text-align: center;
+}
+
+.titulo-secao {
+  font-family: var(--fonte-romantica);
+  font-size: clamp(2.2rem, 5.8vw, 3.3rem);
+  line-height: 1.1;
+  background: var(--grad-titulo);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 14px;
+}
+
+.titulo-secao .emoji {
+  display: inline-block;
+  font-size: .72em;
+  margin-left: .08em;
+  vertical-align: -.04em;
+  text-shadow: none;
+}
+
+.subtitulo-secao {
+  font-size: 1.1rem;
+  color: var(--texto-suave);
+  max-width: 640px;
+  margin: 0 auto 42px;
+  line-height: 1.7;
+}
+
+/* Animação de revelar ao rolar a página (classe trocada pelo script embutido) */
+.revelar {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity .9s cubic-bezier(.22,1,.36,1), transform .9s cubic-bezier(.22,1,.36,1);
+}
+
+.revelar.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Superfície de cartão translúcido reutilizável (glassmorphism) */
+.card-historia,
+.card-amor,
+.card-zoeira,
+.gif-card,
+.bilhetinho,
+.contador-bloco,
+.modal-conteudo {
+  background: var(--grad-card);
+  backdrop-filter: blur(var(--blur-sm));
+  -webkit-backdrop-filter: blur(var(--blur-sm));
+}
+
+/* ───────── Nossa história ───────── */
+.linha-do-tempo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.card-historia {
+  position: relative;
+  border-radius: var(--raio);
+  padding: 32px 26px;
+  box-shadow: var(--sombra);
+  border: var(--borda-vidro);
+  border-top: 4px solid var(--rosa);
+  transition: transform .4s cubic-bezier(.22,1,.36,1), box-shadow .4s ease;
+  text-align: left;
+  overflow: hidden;
+}
+
+.card-historia::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: var(--grad-suave);
+  opacity: 0;
+  transition: opacity .4s ease;
+}
+
+.card-historia:hover {
+  transform: translateY(-8px) rotate(-.5deg);
+  box-shadow: var(--sombra-lg);
+}
+.card-historia:hover::before { opacity: 1; }
+
+.card-historia:nth-child(2) { border-top-color: var(--lilas); }
+.card-historia:nth-child(3) { border-top-color: var(--vermelho); }
+
+.card-icone {
+  font-size: 2.4rem;
+  margin-bottom: 12px;
+  display: inline-grid;
+  place-items: center;
+  width: 60px; height: 60px;
+  border-radius: 18px;
+  background: linear-gradient(150deg, var(--lilas-claro), #fff2f8);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.8);
+}
+
+.card-historia h3 {
+  font-family: var(--fonte-romantica);
+  font-size: 1.75rem;
+  color: var(--rosa-forte);
+  margin-bottom: 10px;
+}
+
+.card-historia p { line-height: 1.7; font-size: .99rem; color: var(--texto); }
+
+/* ───────── Seções especiais (novidades: 3 meses / 3 coisas que amo) ───────── */
+.secao-especial .linha-do-tempo,
+.secao-especial .grade-amor {
+  position: relative;
+  padding: clamp(26px, 4vw, 42px);
+  border-radius: var(--raio-lg);
+  background: linear-gradient(160deg, rgba(255,255,255,.55), rgba(244,236,255,.4));
+  border: var(--borda-vidro);
+  box-shadow: var(--sombra);
+  backdrop-filter: blur(var(--blur-sm));
+  -webkit-backdrop-filter: blur(var(--blur-sm));
+}
+
+/* selo "novidade" delicado acima do título das seções especiais */
+.secao-especial .titulo-secao {
+  position: relative;
+  display: inline-block;
+}
+.secao-especial .titulo-secao::before {
+  content: "novidade especial";
+  display: block;
+  font-family: var(--fonte-corpo);
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  -webkit-text-fill-color: var(--rosa-forte);
+  color: var(--rosa-forte);
+  margin-bottom: 10px;
+}
+
+/* ───────── Seção da zoeira ───────── */
+.card-zoeira {
+  position: relative;
+  border: none;
+  border-radius: var(--raio-lg);
+  padding: clamp(38px, 6vw, 60px);
+  box-shadow: var(--sombra-lg);
+  transform: rotate(-1deg); /* tortinho de propósito, charme de bilhetinho */
+  transition: transform .4s ease;
+  overflow: hidden;
+}
+.card-zoeira::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  border-radius: inherit;
+  background: repeating-linear-gradient(135deg, var(--rosa) 0 10px, transparent 10px 22px);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  opacity: .55;
+  pointer-events: none;
+}
+.card-zoeira:hover { transform: rotate(0deg) scale(1.01); }
+
+.card-zoeira-emoji { font-size: 2.8rem; display: block; margin-bottom: 10px; }
+
+.texto-zoeira {
+  font-size: clamp(1.18rem, 3.4vw, 1.55rem);
+  font-weight: 700;
+  margin: 16px 0;
+  color: var(--texto);
+}
+
+.texto-zoeira strong { color: var(--rosa-forte); }
+
+.texto-zoeira-menor { font-size: 1.02rem; color: var(--texto-suave); line-height: 1.75; }
+
+/* ───────── Cards "o que você é pra mim" ───────── */
+.grade-amor {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.card-amor {
+  position: relative;
+  border-radius: var(--raio);
+  padding: 30px 22px;
+  box-shadow: var(--sombra);
+  border: var(--borda-vidro);
+  transition: transform .4s cubic-bezier(.22,1,.36,1), box-shadow .4s ease;
+  overflow: hidden;
+}
+
+.card-amor:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 22px 46px rgba(181, 140, 239, .38);
+}
+
+.card-amor-emoji {
+  font-size: 2.4rem;
+  display: inline-grid;
+  place-items: center;
+  width: 64px; height: 64px;
+  margin-bottom: 6px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 25%, #fff, var(--lilas-claro));
+  box-shadow: var(--sombra-sm), inset 0 1px 0 rgba(255,255,255,.9);
+}
+
+.card-amor h3 {
+  font-family: var(--fonte-romantica);
+  font-size: 1.6rem;
+  color: var(--rosa-forte);
+  margin: 10px 0;
+}
+
+.card-amor p { font-size: .97rem; line-height: 1.65; color: var(--texto); }
+
+/* ───────── Blocos especiais de comemoração dos 3 meses ───────── */
+.grade-comemoracao {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+}
+
+.mini-marco,
+.promessa-card,
+.motivo-surpresa {
+  background: var(--grad-card);
+  border: var(--borda-vidro);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  backdrop-filter: blur(var(--blur-sm));
+  -webkit-backdrop-filter: blur(var(--blur-sm));
+}
+
+.mini-marco {
+  position: relative;
+  padding: 28px 20px;
+  overflow: hidden;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.mini-marco::after {
+  content: "";
+  position: absolute;
+  inset: auto 18px 16px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--grad-suave);
+  opacity: .65;
+}
+
+.mini-marco:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--sombra-lg);
+}
+
+.mini-marco strong {
+  display: block;
+  font-family: var(--fonte-romantica);
+  font-size: clamp(2.1rem, 5vw, 3rem);
+  line-height: 1;
+  background: var(--grad-titulo);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+}
+
+.mini-marco span {
+  display: block;
+  color: var(--texto);
+  font-weight: 700;
+}
+
+.mini-marco small {
+  display: block;
+  margin-top: 8px;
+  color: var(--texto-suave);
+  line-height: 1.55;
+}
+
+.promessas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.promessa-card {
+  padding: 28px 22px;
+  text-align: left;
+  border-left: 5px solid var(--rosa);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.promessa-card:nth-child(even) { border-left-color: var(--lilas); }
+
+.promessa-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--sombra-lg);
+}
+
+.promessa-card h3 {
+  font-family: var(--fonte-romantica);
+  font-size: 1.55rem;
+  color: var(--rosa-forte);
+  margin-bottom: 8px;
+}
+
+.promessa-card p {
+  color: var(--texto);
+  line-height: 1.65;
+}
+
+.motivo-surpresa {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: clamp(30px, 6vw, 48px);
+  border: 2px dashed rgba(230, 77, 140, .32);
+}
+
+.motivo-texto {
+  min-height: 3.2em;
+  margin: 0 auto 24px;
+  max-width: 620px;
+  color: var(--texto);
+  font-size: clamp(1.08rem, 3vw, 1.25rem);
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.motivo-texto.trocando {
+  animation: motivo-piscar .34s ease both;
+}
+
+@keyframes motivo-piscar {
+  0% { opacity: .25; transform: translateY(8px) scale(.98); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* ───────── Contador romântico ───────── */
+.contador {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  margin: 30px 0 16px;
+}
+
+.contador-bloco {
+  position: relative;
+  border-radius: 22px;
+  box-shadow: var(--sombra);
+  border: var(--borda-vidro);
+  padding: 22px 14px;
+  min-width: 104px;
+  overflow: hidden;
+  transition: transform .35s ease;
+}
+
+/* faixa de brilho comemorativa na base */
+.contador-bloco::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 5px;
+  background: var(--grad-botao);
+}
+/* leve reflexo no topo */
+.contador-bloco::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 45%;
+  background: linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0));
+  pointer-events: none;
+}
+.contador-bloco:hover { transform: translateY(-5px); }
+
+.contador-bloco span {
+  display: block;
+  font-family: var(--fonte-corpo);
+  font-size: clamp(2rem, 5.6vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1;
+  background: var(--grad-titulo);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-variant-numeric: tabular-nums;
+}
+
+.contador-bloco small {
+  display: block;
+  margin-top: 8px;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  font-size: .7rem;
+  font-weight: 600;
+  color: var(--texto-suave);
+}
+
+.contador-legenda { font-style: italic; color: var(--texto-suave); font-size: 1.05rem; }
+
+/* ───────── Galeria de GIFs ───────── */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 20px;
+}
+
+/* Cards só com GIF: sem legenda, mais limpos e com cara de sticker */
+.gif-card {
+  position: relative;
+  isolation: isolate;
+  border: var(--borda-vidro);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  padding: 14px;
+  transition: transform .4s cubic-bezier(.22,1,.36,1), box-shadow .4s ease, border-color .4s ease;
+  display: grid;
+  place-items: center;
+  min-height: 194px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.gif-card::before {
+  content: "♡";
+  position: absolute;
+  top: 8px;
+  right: 14px;
+  z-index: -1;
+  color: rgba(230, 77, 140, .16);
+  font-size: 3.4rem;
+  line-height: 1;
+  transform: rotate(12deg);
+  transition: transform .4s ease, opacity .4s ease;
+}
+
+.gif-card:hover {
+  transform: translateY(-8px) rotate(1deg) scale(1.03);
+  border-color: rgba(230, 77, 140, .5);
+  box-shadow: 0 22px 44px rgba(230, 77, 140, .26);
+}
+
+.gif-card:hover::before {
+  opacity: .9;
+  transform: rotate(22deg) scale(1.15);
+}
+
+.gif-card img {
+  width: 100%;
+  max-width: 170px;
+  aspect-ratio: 1 / 1;       /* mantém o card quadradinho mesmo carregando */
+  object-fit: contain;
+  border-radius: 18px;
+  background: linear-gradient(150deg, var(--lilas-claro), #fff5fa);
+  padding: 8px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.7);
+}
+
+/* Coraçãozinho exibido se um GIF não carregar (ver script embutido) */
+.gif-fallback {
+  width: 100%;
+  max-width: 170px;
+  aspect-ratio: 1 / 1;
+  border-radius: 18px;
+  background: linear-gradient(150deg, var(--lilas-claro), #fff5fa);
+  display: grid;
+  place-items: center;
+  font-size: 3rem;
+}
+
+/* ───────── Bilhetinhos fofos ───────── */
+.bilhetinhos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.bilhetinho {
+  position: relative;
+  border-left: 6px solid var(--rosa);
+  border-radius: 18px;
+  box-shadow: var(--sombra);
+  padding: 26px 22px 24px;
+  font-size: 1rem;
+  line-height: 1.65;
+  text-align: left;
+  color: var(--texto);
+  opacity: 0;
+  transform: translateY(22px) rotate(-1deg);
+  animation: bilhete-entrar .8s cubic-bezier(.22,1,.36,1) forwards;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+/* linha de "papel de carta" sutil */
+.bilhetinho::before {
+  content: "";
+  position: absolute;
+  left: 22px; right: 22px; top: 14px;
+  height: 1px;
+  background: repeating-linear-gradient(90deg, rgba(230,77,140,.18) 0 6px, transparent 6px 12px);
+}
+/* selinho de coração no canto */
+.bilhetinho::after {
+  content: "💗";
+  position: absolute;
+  top: 12px; right: 16px;
+  font-size: 1rem;
+  opacity: .8;
+}
+
+.bilhetinho:hover {
+  transform: translateY(-5px) rotate(0deg);
+  box-shadow: var(--sombra-lg);
+}
+
+.bilhetinho:nth-child(even) {
+  border-left-color: var(--lilas);
+  transform: translateY(22px) rotate(1deg);
+}
+
+@keyframes bilhete-entrar {
+  to { opacity: 1; transform: translateY(0) rotate(0); }
+}
+
+/* ═══════════════════════════════════════════════
+   MODAL SURPRESA
+   ═══════════════════════════════════════════════ */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: radial-gradient(circle at 50% 30%, rgba(216,58,121,.4), rgba(90,61,81,.62));
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  animation: overlay-entrar .4s ease both;
+}
+
+@keyframes overlay-entrar {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.modal-conteudo {
+  position: relative;
+  border-radius: 32px;
+  border: var(--borda-vidro);
+  max-width: 540px;
+  padding: clamp(34px, 6vw, 56px);
+  text-align: center;
+  box-shadow: var(--sombra-lg), 0 0 40px rgba(255,158,196,.35);
+  animation: modal-entrar .55s cubic-bezier(.34, 1.56, .64, 1) both;
+  overflow: hidden;
+}
+
+/* moldura de gradiente no modal */
+.modal-conteudo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  border-radius: inherit;
+  background: var(--grad-borda);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  pointer-events: none;
+}
+
+@keyframes modal-entrar {
+  from { opacity: 0; transform: scale(.7) translateY(40px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.modal-emoji {
+  font-size: 3.4rem;
+  display: block;
+  margin-bottom: 16px;
+  animation: pulsar 1.2s ease-in-out infinite;
+  filter: drop-shadow(0 5px 12px rgba(216,58,121,.35));
+}
+
+.modal-texto {
+  font-size: clamp(1.08rem, 3vw, 1.3rem);
+  font-weight: 600;
+  line-height: 1.75;
+  color: var(--texto);
+  margin-bottom: 28px;
+}
+
+/* ───────── Rodapé ───────── */
+.rodape {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 52px 20px 68px;
+  font-weight: 600;
+  color: var(--texto);
+}
+
+.rodape-mini {
+  margin-top: 10px;
+  font-size: .82rem;
+  color: var(--texto-suave);
+  font-weight: 500;
+}
+
+/* ───────── Utilitários ───────── */
+.escondido { display: none !important; }
+
+/* ───────── Acessibilidade: menos animação para quem prefere ───────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+  html { scroll-behavior: auto; }
+}
+
+/* ───────── Foco visível para acessibilidade ───────── */
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--rosa-forte);
+  outline-offset: 3px;
+}
+
+/* ───────── Tablet ───────── */
+@media (max-width: 768px) {
+  .secao { padding: clamp(52px, 8vw, 80px) 20px; }
+  .secao-especial .linha-do-tempo,
+  .secao-especial .grade-amor { padding: 22px; }
+}
+
+/* ───────── Ajustes para telas pequenas ───────── */
+@media (max-width: 480px) {
+  .contador { gap: 12px; }
+  .contador-bloco { min-width: 76px; padding: 16px 8px; }
+  .envelope-corpo { padding: 66px 20px 34px; }
+  .envelope-aba {
+    border-left-width: 76px;
+    border-right-width: 76px;
+    border-top-width: 60px;
+  }
+  .envelope-aba::after {
+    top: -60px; left: -76px;
+    border-left-width: 76px;
+    border-right-width: 76px;
+    border-top-width: 60px;
+  }
+  .carta-aberta { padding: 30px 22px; }
+  .modal-conteudo { padding: 30px 22px; }
+  .titulo-principal { font-size: clamp(2.2rem, 11vw, 3rem); }
+  .card-historia, .card-amor { padding: 26px 20px; }
+}
+  </style>
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════════
+       FUNDO MÁGICO (corações e brilhos são criados
+       aqui dentro pelo script embutido)
+       ════════════════════════════════════════════ -->
+  <div id="fundo-magico" aria-hidden="true"></div>
+
+  <!-- ════════════════════════════════════════════
+       1) TELA INICIAL — A CARTINHA DE AMOR
+       ════════════════════════════════════════════ -->
+  <header class="hero">
+    <!-- Envelope fechado: clique para abrir o presente -->
+    <div id="envelope" class="envelope" role="button" tabindex="0"
+         aria-label="Clique para abrir a cartinha de amor">
+      <div class="envelope-aba"></div>
+      <div class="envelope-corpo">
+        <p class="envelope-texto">Para: Amanda 💌<br /><span>toque para abrir</span></p>
+      </div>
+    </div>
+
+    <!-- Conteúdo que aparece quando a cartinha abre -->
+    <div id="carta-aberta" class="carta-aberta escondido">
+      <p class="eyebrow">💌 uma cartinha especial dos nossos 3 meses 💌</p>
+      <h1 class="titulo-principal">
+        Feliz 3 meses,<br />
+        <span class="destaque">Minha PINCESINHA</span> <span class="emoji">💖</span>
+      </h1>
+      <!-- Frase com efeito de digitação (as frases ficam no script embutido) -->
+      <p class="frase-digitada">
+        <span id="texto-digitado"></span><span class="cursor">|</span>
+      </p>
+      <a href="#historia" class="botao botao-suave">Vem ler nossa história 🥰</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ════════════════════════════════════════════
+         2) NOSSA HISTÓRIA — DISCORD, SERVIDOR IRONIA
+         ════════════════════════════════════════════ -->
+    <section id="historia" class="secao revelar">
+      <h2 class="titulo-secao">Nossa História <span class="emoji">📖</span></h2>
+      <p class="subtitulo-secao">Tudo começou no Discord, no servidor <strong>Ironia</strong>...</p>
+
+      <div class="linha-do-tempo">
+        <article class="card-historia">
+          <div class="card-icone">🎧</div>
+          <h3>O encontro</h3>
+          <p>
+            Em meio a tanta gente num servidor chamado <strong>Ironia</strong>,
+            o destino (e a internet) resolveu cruzar nossos caminhos.
+            Quem diria que ali, entre uma call e outra, eu ia encontrar você?
+          </p>
+        </article>
+
+        <article class="card-historia">
+          <div class="card-icone">😂</div>
+          <h3>A zoeira</h3>
+          <p>
+            Você estava rouca naquele dia, e claro que eu não perdoei:
+            comecei a implicar, zoar, provocar... Era só brincadeira,
+            mas eu já estava prestando atenção em você mais do que devia.
+          </p>
+        </article>
+
+        <article class="card-historia">
+          <div class="card-icone">💞</div>
+          <h3>O amor</h3>
+          <p>
+            A zoeira virou conversa, a conversa virou carinho,
+            o carinho virou saudade... e a saudade virou amor.
+            Hoje você é, simplesmente, o amor da minha vida.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao secao-especial revelar">
+      <h2 class="titulo-secao">3 meses com você <span class="emoji">💘</span></h2>
+      <p class="subtitulo-secao">
+        Três meses podem parecer pouco, mas com você já viraram história, carinho e saudade boa.
+      </p>
+
+      <div class="linha-do-tempo">
+        <article class="card-historia">
+          <div class="card-icone">🌱</div>
+          <h3>Mês 1 — O começo</h3>
+          <p>
+            Foi quando eu percebi que você não era só alguém legal de conversar.
+            Você começou a virar parte do meu dia, do meu sorriso e dos meus pensamentos.
+          </p>
+        </article>
+
+        <article class="card-historia">
+          <div class="card-icone">💞</div>
+          <h3>Mês 2 — O carinho crescendo</h3>
+          <p>
+            Cada conversa, cada brincadeira e cada momento contigo só me deram mais
+            certeza de que eu queria você comigo. A zoeira virou carinho, e o carinho virou amor.
+          </p>
+        </article>
+
+        <article class="card-historia">
+          <div class="card-icone">💝</div>
+          <h3>Mês 3 — Hoje</h3>
+          <p>
+            Hoje eu olho pra esses três meses e penso: que sorte a minha te ter,
+            Amanda. Que isso seja só o começo de muita coisa linda nossa.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao secao-especial revelar">
+      <h2 class="titulo-secao">3 coisas que eu amo em você <span class="emoji">👑</span></h2>
+
+      <div class="grade-amor">
+        <div class="card-amor">
+          <span class="card-amor-emoji">💗</span>
+          <h3>Sua paz</h3>
+          <p>
+            Mesmo quando o mundo parece bagunçado, você consegue ser meu lugar calmo.
+            Sua presença me faz bem de um jeito que eu nem sei explicar.
+          </p>
+        </div>
+        <div class="card-amor">
+          <span class="card-amor-emoji">😂</span>
+          <h3>Seu jeitinho</h3>
+          <p>
+            Eu amo suas risadas, suas brincadeiras, suas manias e até quando você briga comigo.
+            Tudo em você tem um pedacinho que me prende.
+          </p>
+        </div>
+        <div class="card-amor">
+          <span class="card-amor-emoji">💖</span>
+          <h3>Seu carinho</h3>
+          <p>
+            Você me faz sentir amado de um jeito leve, bonito e verdadeiro.
+            Estar com você é uma das melhores partes dos meus dias.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-especial revelar">
+      <h2 class="titulo-secao">3 meses em números <span class="emoji">💞</span></h2>
+      <p class="subtitulo-secao">
+        Não dá pra medir amor certinho, mas dá pra tentar transformar um pouquinho de nós em lembrança.
+      </p>
+
+      <div class="grade-comemoracao">
+        <article class="mini-marco">
+          <strong>3</strong>
+          <span>meses de nós</span>
+          <small>Três meses virando rotina boa, saudade bonita e vontade de ficar perto.</small>
+        </article>
+        <article class="mini-marco">
+          <strong>1</strong>
+          <span>PINCESINHA</span>
+          <small>A mais linda, estressadinha, engraçada e importante do meu mundo.</small>
+        </article>
+        <article class="mini-marco">
+          <strong>∞</strong>
+          <span>risadas e calls</span>
+          <small>Porque com você até conversa boba vira parte favorita do meu dia.</small>
+        </article>
+        <article class="mini-marco">
+          <strong>100%</strong>
+          <span>certeza</span>
+          <small>A certeza de que eu quero continuar escolhendo você, Amanda.</small>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao revelar">
+      <h2 class="titulo-secao">Promessas pros próximos meses <span class="emoji">💌</span></h2>
+      <p class="subtitulo-secao">
+        Porque esses 3 meses são só o comecinho, e eu ainda quero viver muita coisa linda com você.
+      </p>
+
+      <div class="promessas-grid">
+        <article class="promessa-card">
+          <h3>Continuar te escolhendo</h3>
+          <p>Nos dias fofos, nos dias difíceis, nas brincadeiras e até quando você brigar comigo.</p>
+        </article>
+        <article class="promessa-card">
+          <h3>Cuidar do nosso carinho</h3>
+          <p>Com conversa, paciência, risada, respeito e aquele jeitinho nosso que ninguém entende igual.</p>
+        </article>
+        <article class="promessa-card">
+          <h3>Guardar nossas memórias</h3>
+          <p>Das calls, das zoeiras, dos surtos bobos e de cada detalhe que faz eu lembrar de você sorrindo.</p>
+        </article>
+        <article class="promessa-card">
+          <h3>Te amar sem pressa</h3>
+          <p>Um dia de cada vez, mas sempre com vontade de fazer esse amor crescer mais um pouquinho.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════
+         3) SEÇÃO ENGRAÇADA — A VOZ ROUCA LENDÁRIA
+         ════════════════════════════════════════════ -->
+    <section class="secao secao-zoeira revelar">
+      <div class="card-zoeira">
+        <span class="card-zoeira-emoji">🎤😹</span>
+        <h2 class="titulo-secao">Capítulo Cômico</h2>
+        <p class="texto-zoeira">
+          Quem diria que uma <strong>“voz rouca de mãe solteira”</strong>
+          ia virar o amor da minha vida? kkkkk
+        </p>
+        <p class="texto-zoeira-menor">
+          Eu zoando, dizendo que você vendia droga e era mãe solteira...
+          e o destino rindo da minha cara, porque no fim quem foi
+          completamente conquistado fui eu. 🤡➡️🥰
+        </p>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════
+         4) SEÇÃO ROMÂNTICA — MINHA PAZ
+         ════════════════════════════════════════════ -->
+    <section class="secao revelar">
+      <h2 class="titulo-secao">O que você é pra mim <span class="emoji">💗</span></h2>
+      <div class="grade-amor">
+        <div class="card-amor">
+          <span class="card-amor-emoji">💗</span>
+          <h3>Minha paz</h3>
+          <p>Quando o mundo aperta, é na sua voz (rouca ou não 😏) que eu encontro calma.</p>
+        </div>
+        <div class="card-amor">
+          <span class="card-amor-emoji">🌻</span>
+          <h3>Minha alegria</h3>
+          <p>Seu jeito, suas risadas e até suas brigas comigo deixam meus dias mais coloridos.</p>
+        </div>
+        <div class="card-amor">
+          <span class="card-amor-emoji">👑</span>
+          <h3>Minha PINCESINHA</h3>
+          <p>O apelido é fofo, mas nem chega perto do tamanho do que eu sinto por você.</p>
+        </div>
+        <div class="card-amor">
+          <span class="card-amor-emoji">💫</span>
+          <h3>O amor da minha vida</h3>
+          <p>De uma zoeira no Discord pra um amor de verdade. Eu escolheria você de novo, sempre.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════
+         5 e 6) CONTADOR ROMÂNTICO + BOTÃO SURPRESA
+         (a data do contador é configurada no script embutido)
+         ════════════════════════════════════════════ -->
+    <section class="secao secao-contador revelar">
+      <h2 class="titulo-secao">Te amando há... <span class="emoji">⏳</span><span class="emoji">💘</span></h2>
+      <div id="contador" class="contador">
+        <div class="contador-bloco"><span id="dias">0</span><small>dias</small></div>
+        <div class="contador-bloco"><span id="horas">0</span><small>horas</small></div>
+        <div class="contador-bloco"><span id="minutos">0</span><small>min</small></div>
+        <div class="contador-bloco"><span id="segundos">0</span><small>seg</small></div>
+      </div>
+      <p class="contador-legenda">...e contando, sem nenhuma vontade de parar. 💖</p>
+
+      <button id="botao-surpresa" class="botao botao-grande">
+        Clique aqui, minha PINCESINHA 💖
+      </button>
+    </section>
+
+    <section class="secao revelar">
+      <h2 class="titulo-secao">Um motivo aleatório pra te amar <span class="emoji">💗</span></h2>
+      <p class="subtitulo-secao">
+        Aperta quantas vezes quiser. Spoiler: motivo é o que não falta.
+      </p>
+
+      <div class="motivo-surpresa">
+        <p id="motivo-texto" class="motivo-texto">
+          Eu amo você porque até o silêncio contigo parece carinho.
+        </p>
+        <button id="botao-motivo" class="botao botao-suave" type="button">
+          Me dá outro motivo 💖
+        </button>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════
+         7) GALERIA DE GIFS FOFOS (Tenor)
+         Para trocar um GIF: use o link direto "media.tenor.com"
+         no atributo src. Os cards não têm legenda, só imagem.
+         Se algum link quebrar, o script embutido mostra um coração no lugar.
+         ════════════════════════════════════════════ -->
+    <section class="secao revelar">
+      <h2 class="titulo-secao">Nossa vibe em GIFs <span class="emoji">💗</span><span class="emoji">💖</span></h2>
+      <p class="subtitulo-secao">Porque todo amor merece uns ursinhos fofos.</p>
+
+      <div class="galeria">
+        <figure class="gif-card">
+          <img src="https://media.tenor.com/gUiu1zyxfzYAAAAi/bear-kiss-bear-kisses.gif"
+               alt="Ursinhos fofos dando beijinho" loading="lazy" />
+        </figure>
+
+        <figure class="gif-card">
+          <img src="https://media.tenor.com/rjXqD4ZOYrMAAAAj/cat-cute.gif"
+               alt="Gatinho fofo mandando beijo" loading="lazy" />
+        </figure>
+
+        <figure class="gif-card">
+          <img src="https://media1.tenor.com/m/LjwBOfvg4r4AAAAd/scuba-scuba-cat.gif"
+               alt="Gatinho dançando de um jeito engraçado" loading="lazy" />
+        </figure>
+
+        <figure class="gif-card">
+          <img src="https://media.tenor.com/NUov1IuCbZgAAAAj/babee.gif"
+               alt="Gatinho fofo brincando" loading="lazy" />
+        </figure>
+
+        <figure class="gif-card">
+          <img src="https://media.tenor.com/mdyeNx5-0d4AAAAM/%EB%AA%A8%EC%B0%8C-%EB%AA%A8%EB%AA%A8%EC%B0%8C.gif"
+               alt="Sticker fofo de gatinho" loading="lazy" />
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- Frases fofas extras que aparecem em cards (preenchidas pelo script embutido) -->
+    <section class="secao revelar">
+      <h2 class="titulo-secao">Bilhetinhos pra você <span class="emoji">💌</span></h2>
+      <div id="bilhetinhos" class="bilhetinhos"></div>
+    </section>
+  </main>
+
+  <!-- ════════════════════════════════════════════
+       MODAL DA MENSAGEM SURPRESA
+       ════════════════════════════════════════════ -->
+  <div id="modal-surpresa" class="modal escondido" role="dialog" aria-modal="true"
+       aria-label="Mensagem surpresa de amor">
+    <div class="modal-conteudo">
+      <span class="modal-emoji">💖</span>
+      <p class="modal-texto">
+        Amanda, hoje a gente completa 3 meses de namoro, e eu só queria te lembrar
+        o quanto você é especial pra mim.
+        <br /><br />
+        Obrigado por cada conversa, cada risada, cada carinho, cada momento bobo
+        e cada pedacinho seu que virou parte da minha vida.
+        <br /><br />
+        Eu amo você, minha PINCESINHA. Que esses 3 meses sejam só o começo
+        de muita coisa linda nossa. 💖
+      </p>
+      <button id="fechar-modal" class="botao botao-suave">Eu também te amo 💖</button>
+    </div>
+  </div>
+
+  <footer class="rodape">
+    <p>Feito com 💖, zoeira e muito amor — do seu namorado pra você, Amanda.</p>
+    <p class="rodape-mini">Discord · Servidor Ironia · Pra sempre nós 💗💖</p>
+  </footer>
+  <script>
+/* ═══════════════════════════════════════════════════════════
+   SITE 3 MESES DE NAMORO — AMANDA 💖
+   Tudo que é interativo mora aqui.
+   As partes que você provavelmente vai querer editar estão
+   marcadas com:  >>> EDITE AQUI <<<
+   ═══════════════════════════════════════════════════════════ */
+
+/* ─────────────────────────────────────────────
+   >>> EDITE AQUI <<<  Data do contador romântico
+   Formato: ano, mês (1 a 12), dia, hora, minuto.
+   Esta é a data de início do namoro.
+   ───────────────────────────────────────────── */
+const DATA_INICIO = new Date(2026, 3, 4, 18, 32, 0); // 04/04/2026 às 18:32 - início do namoro
+
+/* ─────────────────────────────────────────────
+   >>> EDITE AQUI <<<  Frases do efeito de digitação
+   (aparecem uma de cada vez na tela inicial)
+   ───────────────────────────────────────────── */
+const FRASES_DIGITADAS = [
+  "3 meses com você e eu ainda fico bobo sorrindo pra tela 💖",
+  "Minha PINCESINHA favorita do mundo inteiro 👑",
+  "Do servidor Ironia pra minha vida... quem diria, né? 💖",
+  "A zoeira virou carinho, e o carinho virou amor 💞",
+  "Te amo mais a cada dia, Amanda 💗",
+  "Três meses de namoro e uma vontade enorme de viver muito mais com você 💌",
+  "Você é meu presente favorito desses últimos meses 💖",
+];
+
+/* ─────────────────────────────────────────────
+   >>> EDITE AQUI <<<  Bilhetinhos fofos
+   (os cards da seção "Bilhetinhos pra você")
+   ───────────────────────────────────────────── */
+const BILHETINHOS = [
+  "💖 3 meses sendo mais feliz só por ter você comigo.",
+  "💗 Você virou meu lugar favorito, mesmo quando a gente só está conversando.",
+  "👑 Minha PINCESINHA, obrigado por ser meu carinho diário.",
+  "🎧 Tudo começou numa call, numa zoeira... e hoje é uma das coisas mais importantes da minha vida.",
+  "📅 Três meses de nós. E eu ainda fico bobo pensando em você.",
+  "💌 Eu não sei explicar tudo que sinto, mas sei que quero continuar sentindo isso com você.",
+  "💞 Se esses 3 meses já foram assim, imagina tudo que ainda vem pela frente.",
+  "💖 Você faz o simples parecer especial só por estar nele.",
+];
+
+const MOTIVOS_3_MESES = [
+  "Eu amo você porque você consegue transformar uma conversa qualquer na melhor parte do meu dia.",
+  "Eu amo seu jeitinho de rir, brincar, implicar e deixar tudo com cara de nós.",
+  "Eu amo quando a zoeira vira carinho sem a gente nem perceber.",
+  "Eu amo lembrar que tudo começou no Ironia e hoje é uma das coisas mais sérias e bonitas da minha vida.",
+  "Eu amo você porque sua presença me acalma, mesmo de longe.",
+  "Eu amo chamar você de minha PINCESINHA e sentir que esse apelido virou casa.",
+  "Eu amo pensar que esses 3 meses são só o começo da nossa história.",
+  "Eu amo você, Amanda, porque te amar deixa meus dias mais leves.",
+];
+
+/* ═══════════════════════════════════════════════
+   1) ENVELOPE — abre a cartinha ao clicar
+   ═══════════════════════════════════════════════ */
+const envelope = document.getElementById("envelope");
+const cartaAberta = document.getElementById("carta-aberta");
+
+function abrirCarta() {
+  envelope.classList.add("escondido");
+  cartaAberta.classList.remove("escondido");
+  explodirCoracoes(18);   // chuva de corações ao abrir 💖
+  iniciarDigitacao();     // começa o efeito de digitação
+}
+
+envelope.addEventListener("click", abrirCarta);
+// Acessibilidade: abrir também com Enter/Espaço no teclado
+envelope.addEventListener("keydown", (e) => {
+  if (e.key === "Enter" || e.key === " ") {
+    e.preventDefault();
+    abrirCarta();
+  }
+});
+
+/* ═══════════════════════════════════════════════
+   2) EFEITO DE DIGITAÇÃO (tela inicial)
+   ═══════════════════════════════════════════════ */
+const alvoDigitado = document.getElementById("texto-digitado");
+let fraseAtual = 0;
+let digitacaoIniciada = false;
+
+function iniciarDigitacao() {
+  if (digitacaoIniciada) return; // garante que só roda uma vez
+  digitacaoIniciada = true;
+  digitarFrase(FRASES_DIGITADAS[fraseAtual]);
+}
+
+function digitarFrase(frase) {
+  let i = 0;
+  alvoDigitado.textContent = "";
+
+  const intervalo = setInterval(() => {
+    alvoDigitado.textContent += frase[i];
+    i++;
+
+    if (i === frase.length) {
+      clearInterval(intervalo);
+      // Espera 2,6s lendo a frase, depois apaga e digita a próxima
+      setTimeout(apagarFrase, 2600);
+    }
+  }, 55); // velocidade da digitação (menor = mais rápido)
+}
+
+function apagarFrase() {
+  const intervalo = setInterval(() => {
+    alvoDigitado.textContent = alvoDigitado.textContent.slice(0, -1);
+
+    if (alvoDigitado.textContent.length === 0) {
+      clearInterval(intervalo);
+      fraseAtual = (fraseAtual + 1) % FRASES_DIGITADAS.length; // volta pro início
+      digitarFrase(FRASES_DIGITADAS[fraseAtual]);
+    }
+  }, 28); // velocidade ao apagar
+}
+
+/* ═══════════════════════════════════════════════
+   3) CORAÇÕES FLUTUANDO + BRILHOS NO FUNDO
+   ═══════════════════════════════════════════════ */
+const fundo = document.getElementById("fundo-magico");
+const EMOJIS_CORACAO = ["💖", "💕", "💗", "💘", "💝", "💜"];
+const EMOJIS_BRILHO = ["✨", "⭐", "🌸"];
+
+// Respeita quem prefere menos animação no celular/PC
+const reduzMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function criarCoracao() {
+  const coracao = document.createElement("span");
+  coracao.className = "coracao-flutuante";
+  coracao.textContent = EMOJIS_CORACAO[Math.floor(Math.random() * EMOJIS_CORACAO.length)];
+  coracao.style.left = Math.random() * 100 + "vw";
+  coracao.style.fontSize = 14 + Math.random() * 22 + "px";
+  coracao.style.animationDuration = 6 + Math.random() * 6 + "s"; // cada um sobe num ritmo
+  fundo.appendChild(coracao);
+
+  // Remove o coração do HTML quando a animação termina (não acumula lixo)
+  coracao.addEventListener("animationend", () => coracao.remove());
+}
+
+function criarBrilho() {
+  const brilho = document.createElement("span");
+  brilho.className = "brilho";
+  brilho.textContent = EMOJIS_BRILHO[Math.floor(Math.random() * EMOJIS_BRILHO.length)];
+  brilho.style.left = Math.random() * 100 + "vw";
+  brilho.style.top = Math.random() * 100 + "vh";
+  brilho.style.animationDelay = Math.random() * 2 + "s";
+  fundo.appendChild(brilho);
+
+  setTimeout(() => brilho.remove(), 6000);
+}
+
+if (!reduzMovimento) {
+  setInterval(criarCoracao, 900);  // um coração novo a cada 0,9s
+  setInterval(criarBrilho, 700);   // brilhos piscando pelo fundo
+}
+
+/* "Explosão" de corações usada na surpresa e ao abrir a carta */
+function explodirCoracoes(quantidade) {
+  if (reduzMovimento) return;
+  for (let i = 0; i < quantidade; i++) {
+    setTimeout(criarCoracao, i * 80);
+  }
+}
+
+/* ═══════════════════════════════════════════════
+   4) CONTADOR ROMÂNTICO (te amando há...)
+   ═══════════════════════════════════════════════ */
+const elDias = document.getElementById("dias");
+const elHoras = document.getElementById("horas");
+const elMinutos = document.getElementById("minutos");
+const elSegundos = document.getElementById("segundos");
+
+function atualizarContador() {
+  const agora = new Date();
+  let diferenca = agora - DATA_INICIO; // diferença em milissegundos
+
+  if (diferenca < 0) diferenca = 0; // segurança caso a data seja no futuro
+
+  const segundosTotais = Math.floor(diferenca / 1000);
+  const dias = Math.floor(segundosTotais / 86400);
+  const horas = Math.floor((segundosTotais % 86400) / 3600);
+  const minutos = Math.floor((segundosTotais % 3600) / 60);
+  const segundos = segundosTotais % 60;
+
+  elDias.textContent = dias;
+  elHoras.textContent = horas;
+  elMinutos.textContent = minutos;
+  elSegundos.textContent = segundos;
+}
+
+atualizarContador();
+setInterval(atualizarContador, 1000); // atualiza a cada segundo
+
+/* ═══════════════════════════════════════════════
+   5) BOTÃO + MODAL SURPRESA
+   ═══════════════════════════════════════════════ */
+const botaoSurpresa = document.getElementById("botao-surpresa");
+const modal = document.getElementById("modal-surpresa");
+const fecharModal = document.getElementById("fechar-modal");
+
+botaoSurpresa.addEventListener("click", () => {
+  modal.classList.remove("escondido");
+  explodirCoracoes(25); // chuva extra de corações 💖
+});
+
+fecharModal.addEventListener("click", () => modal.classList.add("escondido"));
+
+// Fecha clicando fora da caixinha ou apertando Esc
+modal.addEventListener("click", (e) => {
+  if (e.target === modal) modal.classList.add("escondido");
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") modal.classList.add("escondido");
+});
+
+/* ═══════════════════════════════════════════════
+   6) MOTIVOS ALEATÓRIOS DOS 3 MESES
+   ═══════════════════════════════════════════════ */
+const botaoMotivo = document.getElementById("botao-motivo");
+const motivoTexto = document.getElementById("motivo-texto");
+let motivoAtual = -1;
+
+function mostrarMotivo() {
+  if (!botaoMotivo || !motivoTexto) return;
+
+  let proximo = Math.floor(Math.random() * MOTIVOS_3_MESES.length);
+  if (MOTIVOS_3_MESES.length > 1) {
+    while (proximo === motivoAtual) {
+      proximo = Math.floor(Math.random() * MOTIVOS_3_MESES.length);
+    }
+  }
+
+  motivoAtual = proximo;
+  motivoTexto.classList.remove("trocando");
+  void motivoTexto.offsetWidth;
+  motivoTexto.textContent = MOTIVOS_3_MESES[motivoAtual];
+  motivoTexto.classList.add("trocando");
+  explodirCoracoes(8);
+}
+
+if (botaoMotivo && motivoTexto) {
+  botaoMotivo.addEventListener("click", mostrarMotivo);
+}
+
+/* ═══════════════════════════════════════════════
+   7) BILHETINHOS FOFOS (cards criados pelo JS)
+   ═══════════════════════════════════════════════ */
+const containerBilhetes = document.getElementById("bilhetinhos");
+
+BILHETINHOS.forEach((texto, indice) => {
+  const card = document.createElement("p");
+  card.className = "bilhetinho";
+  card.textContent = texto;
+  card.style.animationDelay = indice * 0.15 + "s"; // entram um de cada vez
+  containerBilhetes.appendChild(card);
+});
+
+/* ═══════════════════════════════════════════════
+   7) REVELAR SEÇÕES AO ROLAR A PÁGINA
+   ═══════════════════════════════════════════════ */
+const observador = new IntersectionObserver(
+  (entradas) => {
+    entradas.forEach((entrada) => {
+      if (entrada.isIntersecting) {
+        entrada.target.classList.add("visivel");
+        observador.unobserve(entrada.target); // anima só uma vez
+      }
+    });
+  },
+  { threshold: 0.15 } // dispara quando 15% da seção aparece
+);
+
+document.querySelectorAll(".revelar").forEach((secao) => observador.observe(secao));
+
+/* ═══════════════════════════════════════════════
+   8) GIFs — se algum link do Tenor quebrar,
+   mostra um coraçãozinho no lugar (layout não quebra)
+   ═══════════════════════════════════════════════ */
+document.querySelectorAll(".gif-card img").forEach((img) => {
+  img.addEventListener("error", () => {
+    const fallback = document.createElement("div");
+    fallback.className = "gif-fallback";
+    fallback.textContent = "💖";
+    fallback.setAttribute("role", "img");
+    fallback.setAttribute("aria-label", img.alt || "Coração fofo");
+    img.replaceWith(fallback);
+  });
+});
+
+// Toque/click em qualquer GIF: mini explosão de corações, sem poluir o layout.
+document.querySelectorAll(".gif-card").forEach((card) => {
+  card.addEventListener("click", () => explodirCoracoes(8));
+});
+  </script>
+</body>
+</html>
